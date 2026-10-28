@@ -1,0 +1,12 @@
+{
+  "playerSpeed": 118,
+  "tapBoost": 120,
+  "ulaySpeed": 100,
+  "initialGap": 100,
+  "uphillPenalty": 12,
+  "downhillBoost": 6,
+  "courseLength": 4500,
+  "terrainMode": "fixed",
+  "startDelay": 2,
+  "timeLimit": 60
+}

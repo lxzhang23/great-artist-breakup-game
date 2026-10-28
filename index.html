@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="《大藝術家：分手長城》繁體中文網頁遊戲基礎頁面。"
+    />
+    <title>大藝術家：分手長城</title>
+    <link rel="stylesheet" href="style.css?v=game6" />
+    <link rel="stylesheet" href="characters.css?v=game19" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="game-frame" aria-label="大藝術家：分手長城遊戲畫面">
+        <div class="screen screen--start is-active" id="start-screen">
+          <div class="portal-page">
+            <button class="portal-music-button" id="portal-music-button" type="button" aria-pressed="true">首頁音樂：開</button>
+            <header class="portal-hero" style="grid-template-rows: 1fr auto">
+              <h1>大藝術家.com</h1>
+              <div class="portal-pitches">
+                <p>你想成為一個優秀的當代藝術家嗎？</p>
+                <p>選擇我們，你值得信賴。</p>
+                <p>藝術家祕籍就在這裡！</p>
+              </div>
+            </header>
+
+            <section class="portal-catalog" aria-label="大藝術家系列遊戲">
+              <div class="portal-catalog__heading">
+                <strong>大藝術家祕籍</strong>
+                <span>八大必修課程</span>
+              </div>
+              <div class="portal-grid">
+                <button class="portal-game-card is-live" id="portal-game-button" type="button">
+                  <span class="portal-number">01</span>
+                  <span class="portal-card-copy">
+                    <strong>《藝術家是如何分手的》</strong>
+                    <span class="portal-card-english" lang="en">HOW ARTISTS BREAK UP</span>
+                    <span class="portal-card-source" lang="en">Marina Abramović &amp; Ulay · <i>The Lovers: The Great Wall Walk</i></span>
+                  </span>
+                  <small>點擊進入</small>
+                </button>
+                <div class="portal-game-card" style="color: #ed1510; background: #fff200"><span class="portal-number">02</span><span class="portal-card-copy"><strong>《藝術家是如何打掃的》</strong><span class="portal-card-english" lang="en">HOW ARTISTS CLEAN</span><span class="portal-card-source" lang="en">Mierle Laderman Ukeles · <i>Washing/Tracks/Maintenance: Outside</i></span></span></div>
+                <div class="portal-game-card"><span class="portal-number">03</span><span class="portal-card-copy"><strong>《藝術家是如何自拍的》</strong><span class="portal-card-english" lang="en">HOW ARTISTS TAKE SELFIES</span><span class="portal-card-source" lang="en">Tehching Hsieh · <i>One Year Performance 1980–1981</i></span></span></div>
+                <div class="portal-game-card" style="background: #ed1510"><span class="portal-number">04</span><span class="portal-card-copy"><strong>《藝術家是如何做飯的》</strong><span class="portal-card-english" lang="en">HOW ARTISTS COOK</span><span class="portal-card-source" lang="en">Paul McCarthy · <i>Bossy Burger</i></span></span></div>
+                <div class="portal-game-card" style="background: #fff200"><span class="portal-number">05</span><span class="portal-card-copy"><strong>《藝術家是如何種樹的》</strong><span class="portal-card-english" lang="en">HOW ARTISTS PLANT TREES</span><span class="portal-card-source" lang="en">Joseph Beuys · <i>7000 Eichen / 7000 Oaks</i></span></span></div>
+                <div class="portal-game-card" style="color: #fff200; background: #ed1510"><span class="portal-number">06</span><span class="portal-card-copy"><strong>《藝術家是如何上香的》</strong><span class="portal-card-english" lang="en">HOW ARTISTS BURN INCENSE</span><span class="portal-card-source" lang="en">Nam June Paik · <i>TV Buddha</i></span></span></div>
+                <div class="portal-game-card"><span class="portal-number">07</span><span class="portal-card-copy"><strong>《藝術家是如何上廁所的》</strong><span class="portal-card-english" lang="en">HOW ARTISTS USE THE TOILET</span><span class="portal-card-source" lang="en">Marcel Duchamp · <i>Fountain</i></span></span></div>
+                <div class="portal-game-card" style="background: #ed1510"><span class="portal-number">08</span><span class="portal-card-copy"><strong>《藝術家是如何保護文物的》</strong><span class="portal-card-english" lang="en">HOW ARTISTS PROTECT CULTURAL RELICS</span><span class="portal-card-source" lang="en">Ai Weiwei · <i>Dropping a Han Dynasty Urn</i></span></span></div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <div class="screen screen--start screen--cover" id="cover-screen" hidden>
+          <div class="sky" aria-hidden="true"></div>
+          <div class="start-copy">
+            <div class="series-label">
+              <span>大藝術家系列遊戲</span>
+              <small lang="en">THE GREAT ARTIST GAME SERIES</small>
+            </div>
+            <h1>大藝術家</h1>
+            <div class="episode-title">
+              <span>藝術家是如何分手的</span>
+              <small lang="en">HOW ARTISTS BREAK UP</small>
+            </div>
+            <button class="pixel-button" id="start-button" type="button">
+              <span>成為大藝術家</span>
+              <small lang="en">BECOME A GREAT ARTIST</small>
+            </button>
+            <button class="cover-return" id="portal-back-button" type="button">返回系列目錄</button>
+          </div>
+        </div>
+
+        <div class="screen screen--game" id="game-screen" hidden>
+          <header class="hud">
+            <div class="hud-card hud-card--progress">
+              <span class="hud-label">到終點</span>
+              <div class="hud-value-row">
+                <strong id="progress-value">0%</strong>
+                <span id="time-value">60秒</span>
+              </div>
+            </div>
+
+            <div class="distance-panel" aria-label="前任距離">
+              <div class="distance-panel__topline">
+                <span>前任距離</span>
+                <strong id="distance-value">安全</strong>
+              </div>
+              <div class="distance-track" aria-hidden="true">
+                <span class="distance-track__danger"></span>
+                <span class="distance-track__marker"></span>
+              </div>
+            </div>
+
+            <div class="hud-card hud-card--speed">
+              <span class="hud-label">速度狀態</span>
+              <strong id="speed-value">0</strong>
+            </div>
+          </header>
+
+          <div class="game-world" id="game-world" aria-label="遊戲場景預覽">
+            <div class="sky" aria-hidden="true">
+              <div class="sun"></div>
+              <div class="cloud cloud--one"></div>
+              <div class="cloud cloud--two"></div>
+              <div class="mountain mountain--far"></div>
+              <div class="mountain mountain--near"></div>
+            </div>
+            <div class="pixel-cloud-layer" aria-hidden="true"></div>
+
+            <div class="foreground-platform" aria-hidden="true"></div>
+
+            <div class="wall wall--game" aria-hidden="true">
+              <div class="watchtower watchtower--small"></div>
+              <div class="character character--ulay is-waiting" id="ulay-character">
+                <span class="character__name">烏雷</span>
+              </div>
+              <div class="character character--marina character--game" id="marina-character">
+                <span class="character__name">阿布拉莫維奇</span>
+              </div>
+              <div class="finish-marker" id="finish-marker">分手<br />終點</div>
+            </div>
+
+            <div class="countdown-overlay" id="countdown-overlay" hidden aria-live="assertive">
+              <strong id="countdown-value">3</strong>
+            </div>
+
+            <div class="terrain-float" id="terrain-status" data-terrain="flat" aria-live="polite">平路</div>
+            <button class="pause-button" id="pause-button" type="button" aria-label="暫停遊戲">Ⅱ</button>
+            <div class="pause-overlay" id="pause-overlay" hidden>
+              <strong>已暫停</strong>
+              <button class="pixel-button" id="resume-button" type="button">繼續</button>
+            </div>
+          </div>
+
+          <div class="prototype-banner" hidden>
+            <span id="game-message" aria-live="polite">烏雷將在 0.5 秒後出現</span>
+            <span>連續點按 ← / → 移動；點得越快，單次移動越遠；長按無效</span>
+            <div class="banner-actions">
+              <button class="text-button" id="debug-button" type="button" aria-expanded="false">
+                數值調試
+              </button>
+              <button class="text-button" id="restart-button" type="button">重新開始</button>
+              <button class="text-button" id="music-button" type="button" aria-pressed="true">音樂：開</button>
+              <button class="text-button" id="back-button" type="button">返回封面</button>
+            </div>
+          </div>
+
+          <aside class="debug-panel" id="debug-panel" hidden aria-label="速度數值調試">
+            <div class="debug-panel__heading">
+              <div>
+                <span>測試工具</span>
+                <strong>追趕速度方案</strong>
+              </div>
+              <button class="debug-close" id="debug-close" type="button" aria-label="關閉數值調試">×</button>
+            </div>
+
+            <label class="debug-control">
+              <span>單次點按基礎速度 <output id="player-speed-output">118</output></span>
+              <input id="player-speed-input" type="range" min="90" max="150" step="1" value="118" />
+            </label>
+            <label class="debug-control">
+              <span>快速連點加速度 <output id="tap-boost-output">120</output></span>
+              <input id="tap-boost-input" type="range" min="0" max="120" step="1" value="120" />
+            </label>
+            <label class="debug-control">
+              <span>烏雷速度 <output id="ulay-speed-output">100</output></span>
+              <input id="ulay-speed-input" type="range" min="80" max="135" step="1" value="100" />
+            </label>
+            <label class="debug-control">
+              <span>初始前任距離 <output id="initial-gap-output">100</output></span>
+              <input id="initial-gap-input" type="range" min="100" max="600" step="5" value="100" />
+            </label>
+            <label class="debug-control">
+              <span>上樓梯減速 <output id="uphill-penalty-output">12%</output></span>
+              <input id="uphill-penalty-input" type="range" min="0" max="50" step="1" value="12" />
+            </label>
+            <label class="debug-control">
+              <span>下樓加速 <output id="downhill-boost-output">6%</output></span>
+              <input id="downhill-boost-input" type="range" min="0" max="50" step="1" value="6" />
+            </label>
+            <label class="debug-control">
+              <span>地形模式</span>
+              <select id="terrain-select">
+                <option value="fixed" selected>固定測試路線</option>
+                <option value="random">每局隨機路線</option>
+                <option value="flat">平路</option>
+                <option value="uphill">上樓梯</option>
+                <option value="downhill">下樓</option>
+              </select>
+            </label>
+            <label class="debug-control">
+              <span>關卡長度 <output id="course-length-output">4500</output></span>
+              <input id="course-length-input" type="range" min="4500" max="8000" step="100" value="4500" />
+            </label>
+
+            <div class="debug-summary" id="debug-summary"></div>
+            <button class="debug-apply" id="apply-debug-button" type="button">套用並重新開始</button>
+          </aside>
+
+          <div class="result-overlay" id="result-overlay" hidden>
+            <div class="result-card" id="result-card">
+              <span class="result-card__label">《大藝術家》</span>
+              <div class="result-heart" aria-hidden="true">♥</div>
+              <h2 id="result-title">分手成功。</h2>
+              <p id="result-detail"></p>
+              <button class="pixel-button" id="result-restart-button" type="button">再試一次</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <p class="page-note">建議使用桌面瀏覽器與鍵盤遊玩</p>
+    </main>
+
+    <audio id="background-music" loop preload="auto">
+      <source src="assets/audio/plains-stage-mintodog.ogg" type="audio/ogg" />
+    </audio>
+    <audio id="portal-music" loop preload="auto">
+      <source src="assets/audio/flowerbed-fields-zane-little.ogg" type="audio/ogg" />
+    </audio>
+
+    <script src="game.js?v=game19"></script>
+  </body>
+</html>

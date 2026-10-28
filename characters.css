@@ -1,0 +1,400 @@
+.screen--game .sky {
+  background-position: var(--route-position, 0%) 58%;
+  background-size: auto 155%;
+  animation: idle-background-drift 18s ease-in-out infinite alternate;
+}
+
+.prototype-banner[hidden] {
+  display: none;
+}
+
+.portal-music-button {
+  position: absolute;
+  z-index: 12;
+  top: 1.2rem;
+  right: 1.2rem;
+  padding: 0.58em 0.78em;
+  border: 4px solid #090909;
+  color: #fff200;
+  background: #ed1510;
+  box-shadow: 4px 4px 0 #1739d6;
+  font: 900 clamp(0.68rem, 1.25vw, 1rem) / 1 inherit;
+  cursor: pointer;
+}
+
+.portal-music-button:hover,
+.portal-music-button:focus-visible {
+  color: #090909;
+  background: #fff200;
+  outline: 3px solid #ed1510;
+  outline-offset: 3px;
+}
+
+/* Keep every portal title and its English source inside its own card. */
+.portal-page,
+.portal-catalog,
+.portal-grid {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.portal-grid {
+  grid-template-rows: repeat(8, minmax(210px, auto));
+}
+
+.portal-game-card {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 210px;
+  padding: 1.05rem 1.1rem 1.05rem clamp(4.8rem, 8vw, 7rem);
+  overflow: hidden;
+}
+
+.portal-card-copy {
+  width: 100%;
+  min-width: 0;
+  padding-right: clamp(0.25rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
+}
+
+.portal-game-card strong,
+.portal-card-english,
+.portal-card-source {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.game-frame:has(#start-screen:not([hidden])) {
+  min-height: 2500px;
+}
+
+.portal-page {
+  grid-template-rows: 26% 74%;
+}
+
+@media (max-width: 700px) {
+  .game-frame:has(#start-screen:not([hidden])) {
+    min-height: 2200px;
+  }
+
+  .portal-page {
+    grid-template-rows: 23% 77%;
+  }
+}
+
+.portal-game-card strong {
+  line-height: 1.04;
+}
+
+.portal-game-card:nth-child(1) strong {
+  font-size: clamp(2rem, 4.6vw, 4rem);
+}
+
+.portal-number {
+  width: clamp(3.8rem, 7vw, 5.8rem);
+}
+
+.screen--cover .pixel-button {
+  margin-top: 3.1em;
+  transform: translateY(18px);
+}
+
+.screen--cover .cover-return {
+  margin-top: 1.8em;
+  transform: translateY(18px);
+}
+
+@media (max-width: 700px) {
+  .portal-grid {
+    grid-template-rows: repeat(8, minmax(185px, auto));
+  }
+
+  .portal-game-card {
+    min-height: 185px;
+    padding-left: 4.1rem;
+  }
+
+  .portal-number {
+    width: 3.35rem;
+  }
+
+  .portal-game-card:nth-child(1) strong {
+    font-size: clamp(1.7rem, 8.5vw, 3rem);
+  }
+}
+
+/* Portal catalogue is intentionally poster-like: every line stays unbroken. */
+.portal-card-copy {
+  overflow: hidden;
+  overflow-wrap: normal;
+}
+
+.portal-game-card strong {
+  font-size: clamp(0.72rem, 3.35vw, 3rem) !important;
+  line-height: 1 !important;
+  letter-spacing: -0.055em;
+  white-space: nowrap !important;
+  overflow-wrap: normal;
+}
+
+.portal-card-english {
+  font-size: clamp(0.48rem, 1.35vw, 1.1rem);
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+.portal-card-source {
+  font-size: clamp(0.36rem, 0.92vw, 0.78rem);
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+@keyframes idle-background-drift {
+  from { background-position: calc(var(--route-position, 0%) - 1.2%) 58%; }
+  to { background-position: calc(var(--route-position, 0%) + 1.2%) 58%; }
+}
+
+.screen--game .wall--game {
+  inset: 0;
+  height: 100%;
+  z-index: 7;
+  pointer-events: none;
+}
+
+.foreground-platform {
+  position: absolute;
+  z-index: 5;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 36%;
+  pointer-events: none;
+  background-image: url("assets/backgrounds/great-wall-platform-v1.png");
+  background-repeat: repeat-x;
+  background-position: var(--platform-shift, 0px) bottom;
+  background-size: auto 100%;
+  image-rendering: pixelated;
+}
+
+.character {
+  z-index: 10;
+  width: clamp(30px, 3.8%, 44px);
+  min-width: 0;
+  aspect-ratio: 0.5833;
+  border: 0;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-size: 600% 200%;
+  box-shadow: none;
+  image-rendering: pixelated;
+}
+
+.screen--game .hud-card,
+.screen--game .distance-panel {
+  border: 4px solid #8a431f;
+  color: #3f2118;
+  background: linear-gradient(#f9cd82 0%, #f1b96a 100%);
+  box-shadow:
+    inset 0 0 0 3px #ffd99a,
+    inset 0 0 0 6px #c57437,
+    4px 4px 0 #5b2d1e;
+  clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px);
+}
+
+.screen--game .hud-label,
+.screen--game .distance-panel__topline span {
+  color: #71331f;
+  text-shadow: 1px 1px 0 #ffe0a1;
+}
+
+.screen--game .hud-card strong,
+.screen--game .distance-panel strong {
+  color: #3f2118;
+  text-shadow: 1px 1px 0 #ffe0a1;
+}
+
+.terrain-status--banner {
+  min-width: 6em;
+  padding: 0.55em 0.8em;
+  border: 3px solid #8a431f;
+  color: #3f2118;
+  background: linear-gradient(#ffd187, #eda95c);
+  box-shadow:
+    inset 0 0 0 2px #ffe3aa,
+    3px 3px 0 #5b2d1e;
+  text-align: center;
+  text-shadow: 1px 1px 0 #ffe0a1;
+}
+
+.terrain-status--banner[data-terrain="uphill"] {
+  color: #8b2525;
+}
+
+.terrain-status--banner[data-terrain="downhill"] {
+  color: #174d7c;
+}
+
+.terrain-float {
+  position: absolute;
+  z-index: 20;
+  top: 25%;
+  left: 50%;
+  min-width: 7em;
+  padding: 0.24em 0.55em;
+  color: #ed1510;
+  font-size: clamp(1.6rem, 5vw, 4rem);
+  font-weight: 950;
+  line-height: 1;
+  text-align: center;
+  -webkit-text-stroke: 2px #fff200;
+  text-shadow: 4px 4px 0 #4a2922;
+  transform: translateX(-50%);
+  animation: terrain-warning-flash 650ms steps(2, end) infinite;
+  pointer-events: none;
+}
+
+.terrain-float[data-terrain="flat"] {
+  visibility: hidden;
+}
+
+@keyframes terrain-warning-flash {
+  0%, 44% { opacity: 1; transform: translateX(-50%) scale(1); }
+  45%, 100% { opacity: 0.18; transform: translateX(-50%) scale(1.06); }
+}
+
+.pause-button {
+  position: absolute;
+  z-index: 22;
+  top: auto;
+  bottom: 3.5%;
+  left: 50%;
+  display: grid;
+  width: clamp(42px, 6vw, 62px);
+  aspect-ratio: 1;
+  padding: 0;
+  border: 4px solid #8a431f;
+  color: #3f2118;
+  background: linear-gradient(#ffd187, #eda95c);
+  box-shadow: inset 0 0 0 3px #ffe3aa, 4px 4px 0 #5b2d1e;
+  font: 950 clamp(1.1rem, 2.8vw, 2rem) / 1 Arial, sans-serif;
+  place-items: center;
+  transform: translateX(-50%);
+  cursor: pointer;
+}
+
+.pause-overlay {
+  position: absolute;
+  z-index: 35;
+  inset: 0;
+  display: grid;
+  color: #fff200;
+  background: rgba(23, 57, 214, 0.78);
+  place-content: center;
+  justify-items: center;
+  gap: 1.2rem;
+}
+
+.pause-overlay[hidden] {
+  display: none;
+}
+
+.pause-overlay strong {
+  font-size: clamp(3rem, 9vw, 7rem);
+  -webkit-text-stroke: 4px #ed1510;
+  text-shadow: 7px 7px 0 #4a2922;
+}
+
+.result-card.is-failure .result-heart {
+  animation: heartbreak-flash 520ms steps(2, end) infinite;
+}
+
+.result-card .pixel-button {
+  margin-top: 0.8em;
+  transform: translateY(-16px);
+}
+
+.screen--cover .start-copy > h1,
+.screen--cover .episode-title {
+  transform: translateY(28px);
+}
+
+.portal-catalog__heading {
+  display: flex;
+  padding: 4% 6%;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.portal-catalog__heading strong {
+  margin: auto;
+  font-size: clamp(4rem, 8vw, 7.2rem);
+  line-height: 1.22;
+  letter-spacing: 0.16em;
+  text-align: center;
+}
+
+@keyframes heartbreak-flash {
+  0%, 44% { opacity: 1; transform: scale(1.08); }
+  45%, 100% { opacity: 0.12; transform: scale(0.9); }
+}
+
+.character::before,
+.character::after {
+  display: none;
+}
+
+.character--marina {
+  bottom: var(--marina-bottom, 27%);
+  background-image: url("assets/characters/run-cycle.png");
+  background-position: 0 0;
+}
+
+.character--ulay {
+  bottom: var(--ulay-bottom, 27%);
+  background-image: url("assets/characters/run-cycle.png");
+  background-position: 0 100%;
+}
+
+.character--marina.is-running {
+  animation: marina-sprite-run 540ms steps(1, end) infinite;
+}
+
+.character--ulay.is-running {
+  animation: ulay-sprite-run 540ms steps(1, end) infinite;
+}
+
+.character--ulay.is-running.is-entering {
+  animation-duration: 390ms;
+}
+
+.character--ulay.is-caught {
+  background-position: 100% 100%;
+}
+
+@keyframes marina-sprite-run {
+  0%, 15% { background-position: 0 0; }
+  16%, 31% { background-position: 20% 0; }
+  32%, 47% { background-position: 40% 0; }
+  48%, 63% { background-position: 60% 0; }
+  64%, 79% { background-position: 80% 0; }
+  80%, 100% { background-position: 100% 0; }
+}
+
+@keyframes ulay-sprite-run {
+  0%, 15% { background-position: 0 100%; }
+  16%, 31% { background-position: 20% 100%; }
+  32%, 47% { background-position: 40% 100%; }
+  48%, 63% { background-position: 60% 100%; }
+  64%, 79% { background-position: 80% 100%; }
+  80%, 100% { background-position: 100% 100%; }
+}
+
+@media (max-width: 700px) {
+  .character {
+    width: clamp(23px, 3.8%, 34px);
+  }
+}
+
