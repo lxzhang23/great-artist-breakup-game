@@ -1,0 +1,7 @@
+/* Match the series exterior only; keep the breakup cover's contents unchanged. */
+body:has(#cover-screen:not([hidden])){background:#fff200}
+.game-frame:has(#cover-screen:not([hidden])){border:6px solid #090909;outline:0;box-shadow:7px 7px #ed1510}
+#cover-screen::before{display:none}
+.game-frame:has(#cover-screen:not([hidden]))+.page-note{color:#090909}
+body:has(#start-screen[hidden]){background:#fff200}
+.game-frame:has(#start-screen[hidden]){border:6px solid #090909;outline:0;box-shadow:7px 7px #ed1510}

@@ -398,3 +398,98 @@
   }
 }
 
+/* game21 portal typography refinements */
+.portal-catalog__heading strong {
+  -webkit-text-stroke: 4px #090909;
+  font-size: 120px;
+  paint-order: fill stroke;
+  text-shadow: none;
+  filter: drop-shadow(8px 8px 0 #1739d6);
+}
+
+.portal-pitches p:nth-child(2) {
+  letter-spacing: 0.12em;
+}
+
+.portal-pitches p:last-child {
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.portal-pitches p:last-child span {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.portal-card-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.portal-card-english,
+.portal-card-source {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.portal-game-card:nth-child(2) .portal-card-copy {
+  color: #ed1510 !important;
+}
+
+.portal-game-card:nth-child(3) .portal-card-copy {
+  color: #090909;
+}
+
+.portal-game-card:nth-child(4) .portal-card-copy {
+  color: #ed1510 !important;
+}
+
+.portal-game-card:nth-child(5) .portal-card-copy {
+  color: #fff200;
+}
+
+.portal-game-card:nth-child(6) .portal-card-copy,
+.portal-game-card:nth-child(7) .portal-card-copy {
+  color: #090909 !important;
+}
+
+.portal-game-card:nth-child(8) .portal-card-copy {
+  color: #ed1510;
+}
+
+.portal-game-card:nth-child(even) small {
+  color: #090909;
+  background: #ed1510;
+}
+
+.portal-game-card:nth-child(2n + 3) small {
+  color: #090909;
+  background: #fff200;
+}
+
+/* Catalogue hover palettes, shared by every course. */
+.portal-game-card { text-decoration: none; transition: background-color .16s, color .16s; }
+.portal-game-card:nth-child(2) { --hover-bg: #1739d6; --hover-ink: #fff200; --hover-edge: #ed1510; }
+.portal-game-card:nth-child(3) { --hover-bg: #fff200; --hover-ink: #090909; --hover-edge: #1739d6; }
+.portal-game-card:nth-child(4) { --hover-bg: #ed1510; --hover-ink: #ffffff; --hover-edge: #1739d6; }
+.portal-game-card:nth-child(5) { --hover-bg: #1739d6; --hover-ink: #ffffff; --hover-edge: #fff200; }
+.portal-game-card:nth-child(6) { --hover-bg: #090909; --hover-ink: #fff200; --hover-edge: #1739d6; }
+.portal-game-card:nth-child(7) { --hover-bg: #fff200; --hover-ink: #1739d6; --hover-edge: #090909; }
+.portal-game-card:nth-child(8) { --hover-bg: #1739d6; --hover-ink: #ffffff; --hover-edge: #ed1510; }
+.portal-game-card:not(.is-live):is(:hover, :focus-visible) {
+  background: var(--hover-bg) !important;
+  outline: 5px solid var(--hover-edge);
+  outline-offset: -8px;
+}
+.portal-game-card:not(.is-live):is(:hover, :focus-visible) .portal-card-copy { color: var(--hover-ink) !important; }
+.portal-game-card:not(.is-live):is(:hover, :focus-visible) .portal-number { color: #090909; background: #fff200; }
+.portal-game-card:not(.is-live):is(:hover, :focus-visible) small { color: #090909; background: #ffffff; }
+

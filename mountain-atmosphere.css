@@ -1,0 +1,11 @@
+#result .result-heading{max-width:100%;text-align:center}#result .participants{white-space:nowrap;font-size:clamp(8px,.9vw,12px);color:#f5f1df;line-height:1.7;letter-spacing:.035em;max-width:100%;margin:10px 0 0}
+#result h1{animation:none}
+.result-title-char{display:inline-block;opacity:0;animation:mountain-type-letter .05s calc(.3s + var(--i)*.12s) steps(1,start) forwards}
+#captured-frame{position:absolute;left:9%;top:9%;width:82%;height:82%;object-fit:contain;image-rendering:pixelated;padding:7px;background:#c6c9b2;box-shadow:6px 8px 0 #303d32;pointer-events:none;z-index:2;animation:photo-print 1.5s ease-out both}
+#flash{z-index:4}#flash.fire{animation:camera-flash .9s ease-out}
+.photo-develop canvas{opacity:.25;transition:opacity 1.4s ease}
+.photo-leaving{opacity:0;transition:opacity .65s ease}
+@keyframes photo-print{0%{opacity:0;transform:scale(1.04) rotate(-1deg)}40%{opacity:.5}100%{opacity:1;transform:scale(1) rotate(-1deg)}}
+@keyframes mountain-type-letter{from{opacity:0}to{opacity:1}}
+@media(max-width:700px){#result .participants{font-size:8px;letter-spacing:0}#captured-frame{padding:3px;box-shadow:3px 4px #303d32}}
+@media(prefers-reduced-motion:reduce){.result-title-char{animation:none;opacity:1}#captured-frame{animation:result-arrival 1s ease both}}

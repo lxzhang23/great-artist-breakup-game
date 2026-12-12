@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff200; color: #fff200; font-family: 'Arial Black', 'Microsoft JhengHei', sans-serif; font-weight: 900; }
+main { max-width: 1180px; min-height: calc(100svh - 48px); margin: 24px auto; background: #1739d6; border: 7px solid #090909; box-shadow: 9px 9px 0 #ed1510; }
+header { display: flex; justify-content: space-between; gap: 20px; padding: 20px 26px; border-bottom: 4px solid #090909; font-size: 14px; }
+a { color: #fff200; text-decoration: none; }
+a:hover, a:focus-visible { color: white; text-decoration: underline; }
+.game-intro { padding: 32px 20px 40px; text-align: center; }
+.series { letter-spacing: .25em; }
+h1 { margin: 20px 0 8px; font-size: clamp(30px, 5vw, 64px); -webkit-text-stroke: 2px #090909; paint-order: stroke fill; text-shadow: 5px 5px 0 #ed1510; }
+.english { margin: 10px 0; font-size: clamp(16px, 2vw, 25px); letter-spacing: .12em; }
+.source { color: white; font: 12px Arial, sans-serif; }
+.clock { width: min(360px, 90%); margin: 30px auto 24px; padding: 22px; color: #090909; background: #fff200; border: 5px solid #090909; box-shadow: 8px 8px 0 #ed1510; display: grid; gap: 16px; letter-spacing: .12em; }
+.clock strong { font: 900 clamp(30px, 6vw, 48px) monospace; background: #090909; color: #fff200; padding: 10px; letter-spacing: 0; }
+.slot { height: 10px; background: #090909; }
+button { padding: 12px 55px; border: 4px solid #090909; background: #ed1510; color: #fff200; box-shadow: 5px 5px 0 #090909; font: inherit; font-size: 24px; cursor: pointer; }
+button:hover, button:focus-visible { background: #fff200; color: #090909; }
+button:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 #090909; }
+.status { color: white; font-size: 13px; margin-top: 24px; }
+@media (max-width: 700px) { main { margin: 12px; } header { padding: 16px 12px; font-size: 12px; } }

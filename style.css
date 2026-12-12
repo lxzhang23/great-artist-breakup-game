@@ -1035,6 +1035,13 @@ body:has(#start-screen:not([hidden])) {
   border-bottom: 0;
   align-items: center;
   font-size: clamp(1.05rem, 2.5vw, 2.25rem);
+  justify-content: center;
+  text-align: center;
+  line-height: 1.14;
+}
+
+.portal-pitches p:first-child {
+  font-size: 36px !important;
 }
 
 .portal-pitches p:nth-child(2) {
@@ -1164,6 +1171,25 @@ body:has(#start-screen:not([hidden])) {
   right: 1.2em;
   bottom: 0.7em;
   font-size: clamp(0.62rem, 1.05vw, 0.92rem);
+  padding: 0.18em 0.52em;
+  color: #000;
+}
+
+.portal-game-card:nth-child(2) small,
+.portal-game-card:nth-child(3) small,
+.portal-game-card:nth-child(5) small,
+.portal-game-card:nth-child(7) small {
+  background: #ed1510;
+}
+
+.portal-game-card:nth-child(4) small,
+.portal-game-card:nth-child(6) small,
+.portal-game-card:nth-child(8) small {
+  background: #fff200;
+}
+
+.portal-game-card:nth-child(3) .portal-card-copy {
+  color: #2342d5;
 }
 
 @media (max-width: 700px) {
@@ -1202,6 +1228,70 @@ body:has(#start-screen:not([hidden])) {
   .portal-number {
     width: 3em;
   }
+}
+
+/* game20 homepage refinements */
+.portal-pitches p {
+  justify-content: center;
+  text-align: center;
+  line-height: 1.14;
+}
+
+.portal-pitches p:first-child {
+  font-size: 36px;
+}
+
+.portal-game-card:nth-child(2) small,
+.portal-game-card:nth-child(3) small,
+.portal-game-card:nth-child(5) small,
+.portal-game-card:nth-child(7) small {
+  padding: 0.18em 0.52em;
+  color: #000;
+  background: #ed1510;
+}
+
+.portal-game-card:nth-child(4) small,
+.portal-game-card:nth-child(6) small,
+.portal-game-card:nth-child(8) small {
+  padding: 0.18em 0.52em;
+  color: #000;
+  background: #fff200;
+}
+
+.portal-game-card:nth-child(3) .portal-card-copy {
+  color: #2342d5;
+}
+
+/* game20 homepage refinements */
+.portal-pitches p {
+  justify-content: center;
+  text-align: center;
+  line-height: 1.14;
+}
+
+.portal-pitches p:first-child {
+  font-size: 36px;
+}
+
+.portal-game-card:nth-child(2) small,
+.portal-game-card:nth-child(3) small,
+.portal-game-card:nth-child(5) small,
+.portal-game-card:nth-child(7) small {
+  padding: 0.18em 0.52em;
+  color: #000;
+  background: #ed1510;
+}
+
+.portal-game-card:nth-child(4) small,
+.portal-game-card:nth-child(6) small,
+.portal-game-card:nth-child(8) small {
+  padding: 0.18em 0.52em;
+  color: #000;
+  background: #fff200;
+}
+
+.portal-game-card:nth-child(3) .portal-card-copy {
+  color: #2342d5;
 }
 
 /* Final user-selected colours and hero spacing. */

@@ -1,0 +1,5 @@
+第二版: check-in-v2.html; ending-demo-v2.html. Original CSS wall card and camera-v41. Frozen JS and room CSS.
+第三版: check-in.html (alias check-in-v3.html); ending-demo.html (alias ending-demo-v3.html). Separate clip, shadow-free paper, pixel camera B.
+
+藝術家是如何上廁所的 第一版：toilet-v1.html（新展廳改動前的獨立快照）。
+藝術家是如何上廁所的 第二版：toilet.html（正面高牆、較中性的配色、增加掛畫、像素木地板、小方展台、兩座不同雕塑及全區繞行）。

@@ -1,0 +1,13 @@
+/* The result occupies exactly the same height as the preceding 480 x 270 scene. */
+.mountain-shell main #cover{height:var(--result-height);min-height:0;max-height:var(--result-height);padding:28px 20px;overflow:hidden}
+.mountain-shell main #result{height:var(--result-height);min-height:0;max-height:var(--result-height);display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto auto;align-items:center;justify-items:center;justify-content:stretch;padding:20px 24px;gap:14px;overflow:hidden}
+#result .result-heading{min-height:0}#result .result-kicker{line-height:1.4;margin:0}
+#result .participants{margin-top:8px}
+#result .photo-mat{min-height:0;min-width:0;height:auto;max-height:none;width:max-content;max-width:85%;aspect-ratio:auto;align-self:center;margin:0}
+#result .photo-mat img{width:auto;height:calc(var(--result-height)*.55 - 12px);max-width:100%;object-fit:contain}
+#result h1{line-height:1.35;font-size:clamp(20px,2.8vw,34px);font-weight:400;position:relative;top:-34px}
+#result .result-actions{margin:0;flex-wrap:nowrap;position:relative;top:-24px}
+#result .result-actions>*{width:95px;min-width:95px;height:42px;padding:0;display:flex;align-items:center;justify-content:center;flex:none}
+.music-credit-link{position:absolute;right:106px;top:19px;text-decoration:none;font-size:14px;color:#fff200}
+@media(max-width:700px){.mountain-shell main #cover{padding:8px 10px}.mountain-shell main #cover .cover-series-label{font-size:8px;margin:0 0 3px}.mountain-shell main #cover h1{font-size:20px;line-height:1.25;margin:5px 0 3px;-webkit-text-stroke:1px;text-shadow:2px 2px #ed1510}.mountain-shell main #cover .english{font-size:9px;margin:4px 0}.mountain-shell main #cover .source{font-size:8px;line-height:1.3;margin:4px 0 8px}.mountain-shell main #cover .episode-start{font-size:10px;min-width:160px;border-width:3px;padding:7px 16px;box-shadow:3px 3px #11162c,inset 0 0 0 2px #fff100}.mountain-shell main #cover .episode-cover-return{font-size:8px;margin-top:10px;padding:3px 8px;border-width:2px}}
+@media(max-width:700px){.mountain-shell main #result{padding:7px 8px;gap:5px}#result .result-kicker{font-size:11px}#result .participants{font-size:8px;margin-top:3px;line-height:1.3}#result .photo-mat{padding:3px;max-width:92%}#result .photo-mat img{height:calc(var(--result-height)*.36 - 6px)}#result h1{font-size:17px;line-height:1.25;top:-15px}#result .result-actions{gap:7px;top:-5px}#result .result-actions>*{font-size:10px;box-shadow:2px 2px #3c4837}.music-credit-link{right:72px;top:15px;font-size:12px}}

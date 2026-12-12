@@ -63,7 +63,7 @@ let musicEnabled = true;
 let portalMusicEnabled = true;
 
 elements.backgroundMusic.volume = 0.34;
-elements.portalMusic.volume = 0.28;
+elements.portalMusic.volume = 0.42;
 
 function playPortalMusic() {
   if (!portalMusicEnabled) return;
@@ -748,6 +748,9 @@ elements.musicButton.addEventListener("click", toggleBackgroundMusic);
 elements.portalMusicButton.addEventListener("click", togglePortalMusic);
 elements.startScreen.addEventListener("pointerdown", () => {
   if (portalMusicEnabled && elements.portalMusic.paused) playPortalMusic();
+}, { once: true });
+window.addEventListener("keydown", () => {
+  if (portalMusicEnabled && elements.portalMusic.paused && !elements.startScreen.hidden) playPortalMusic();
 }, { once: true });
 elements.pauseButton.addEventListener("click", () => setGamePaused(!state.paused));
 elements.resumeButton.addEventListener("click", () => setGamePaused(false));

@@ -1,0 +1,16 @@
+/* Keep the result inside exactly the same game viewport as the preceding scenes. */
+.episode-shell main:has(#result:not([hidden])){height:var(--game-height)}
+.episode-shell #result{height:var(--game-height);min-height:0;display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 20px;overflow:hidden}
+.episode-shell #result .certificate{flex:1;min-height:0;width:min(760px,100%);max-width:760px;display:flex;flex-direction:column;justify-content:space-evenly;padding:12px 18px;margin:0}
+#result .congrats{font-size:14px;line-height:1.4;margin:4px 0}
+.episode-shell #result .certificate h1{font-size:clamp(28px,calc(var(--game-height) * .058),49px);line-height:1.22;margin:4px 0}
+#result .certificate .result-pulp{flex:none;width:240px;height:clamp(48px,calc(var(--game-height) * .1),85px);margin:4px auto}
+#result .certificate dl{width:min(650px,100%);margin:4px auto;flex:none}
+#result .certificate dl>div{padding:8px}
+#result .certificate dt{font-size:14px;line-height:1.3}
+#result .certificate dd{font-size:23px;line-height:1.2;margin:4px 0 0}
+.episode-shell #result .certificate h2{font-size:clamp(22px,calc(var(--game-height) * .038),32px);line-height:1.4;margin:4px 0}
+#result .result-actions{flex:none;gap:16px;margin:0}
+#result .result-actions>*{min-width:155px;font-size:15px;padding:10px 20px}
+#result .art-credit{flex:none;font-size:11px;line-height:1.4;margin:0}
+@media(max-width:700px){.episode-shell #result{padding:14px 10px;gap:12px}.episode-shell #result .certificate{padding:12px 8px}.episode-shell #result .certificate h1{font-size:29px}.episode-shell #result .certificate h2{font-size:22px}#result .certificate .result-pulp{width:210px;height:65px}#result .result-actions{gap:12px;width:100%;justify-content:center}#result .result-actions>*{min-width:125px;font-size:13px;padding:10px 12px}#result .result-seal{position:absolute;right:9px;top:9px;font-size:11px;padding:4px;margin:0}#result .certificate dt{font-size:12px}#result .certificate dd{font-size:22px}#result .art-credit{font-size:10px}}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>藝術家是如何打卡的</title>
+  <link rel="stylesheet" href="check-in-v1.css?v=game29" />
+<link rel="stylesheet" href="site-scrollbars.css?v=1"></head>
+<body>
+  <main>
+    <header><a href="./?v=game29">← 返回系列目錄</a><span>大藝術家 / 02</span></header>
+    <section class="game-intro" aria-labelledby="game-title">
+      <p class="series">大藝術家系列遊戲</p>
+      <h1 id="game-title">藝術家是如何打卡的</h1>
+      <p class="english" lang="en">HOW ARTISTS CLOCK IN</p>
+      <p class="source" lang="en">Tehching Hsieh · One Year Performance 1980–1981</p>
+      <div class="clock" aria-label="打卡鐘界面"><span>TIME CLOCK</span><strong id="clock">00:00:00</strong><div class="slot"></div><span>打卡紀錄 / <b id="count">00</b></span></div>
+      <button id="punch" type="button">打卡</button>
+      <p class="status" id="status" aria-live="polite">界面預覽 · 完整遊戲規則待設定</p>
+    </section>
+  </main>
+  <script>
+    let count = 0;
+    document.querySelector('#punch').addEventListener('click', () => {
+      document.querySelector('#clock').textContent = new Date().toLocaleTimeString('en-GB', { hour12: false });
+      document.querySelector('#count').textContent = String(++count).padStart(2, '0');
+      document.querySelector('#status').textContent = '已記錄本次打卡 · 界面預覽';
+    });
+  </script>
+</body>
+</html>
+
